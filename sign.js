@@ -1,8 +1,8 @@
-import * as pdfjsLib from './pdf.min.js';
+import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/pdf.min.mjs';
 import { rpc, fromB64 } from './cloud.js';
 import { $, el, signaturePad } from './ui.js';
 
-pdfjsLib.GlobalWorkerOptions.workerSrc = './pdf.worker.min.js';
+pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/pdf.worker.min.mjs';
 const token = new URLSearchParams(location.search).get('t') || '';
 const ROLE_NAMES = {
   owner: 'בעל ההיתר', supervisor: 'אחראי לביקורת על הביצוע', sub: 'אחראי משנה לביקורת', coord: 'אחראי לתיאום עם מכון הבקרה',
