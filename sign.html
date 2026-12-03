@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>חתימה על טופס</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  .hl { position: absolute; border: 3px solid #e08a00; border-radius: 6px; background: #ffb30033; animation: pulse 1.4s infinite; pointer-events: none; }
+  .hl span { position: absolute; top: -26px; right: 0; background: #e08a00; color: #fff; font-size: 13px; padding: 1px 8px; border-radius: 6px; white-space: nowrap; }
+  @keyframes pulse { 50% { background: #ffb30066; } }
+  .pwrap { position: relative; }
+  .big-msg { text-align: center; padding: 40px 10px; }
+  .big-msg .ic { font-size: 54px; }
+</style>
+</head>
+<body>
+<header><span>חתימה על טופס</span><small id="who"></small></header>
+<main>
+  <div id="msg" class="status">טוען את הטופס…</div>
+  <div id="doc" hidden>
+    <p class="lead" id="lead"></p>
+    <div class="pages" id="pages"></div>
+  </div>
+</main>
+<div class="bar" id="bar" hidden><button id="btn-sign">חתום על הטופס</button></div>
+<script type="module" src="sign.js"></script>
+</body>
+</html>
